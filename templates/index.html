@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HPC Intelligent Cyber Security</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <h1>HPC Intelligent Cyber Security</h1>
+    <p>AI-Powered Network Intrusion Detection & Analytics</p>
+</header>
+
+<nav>
+    <a href="/">Dashboard</a>
+    <a href="#performance">HPC Performance</a>
+    <a href="#upload">Traffic Analysis</a>
+    <a href="#about">About Project</a>
+</nav>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <h2>Intelligent Network Threat Detection</h2>
+
+    <p>
+        Analyze network traffic using Machine Learning
+        and High Performance Computing.
+    </p>
+
+    <div class="status">
+        <span class="dot"></span>
+        AI Detection Engine Ready
+    </div>
+
+</section>
+
+
+<!-- SYSTEM OVERVIEW -->
+
+<section class="dashboard">
+
+    <h2>System Overview</h2>
+
+    <div class="technology-grid">
+
+        <div class="technology-card">
+            <h3>Model Accuracy</h3>
+            <h2>{{ accuracy }}%</h2>
+        </div>
+
+        <div class="technology-card">
+            <h3>Dataset Records</h3>
+            <h2>{{ dataset_records }}</h2>
+        </div>
+
+        <div class="technology-card">
+            <h3>MPI Processes</h3>
+            <h2>{{ mpi_processes }}</h2>
+        </div>
+
+        <div class="technology-card">
+            <h3>Processing Speedup</h3>
+            <h2>{{ speedup }}x</h2>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- HPC PERFORMANCE -->
+
+<section id="performance" class="about">
+
+    <h2>HPC Performance Analytics</h2>
+
+    <p>Sequential Processing vs MPI Parallel Processing</p>
+
+    <div class="technology-grid">
+
+        <div class="technology-card">
+            <h3>Sequential Execution</h3>
+            <h2>{{ sequential_time }} sec</h2>
+            <p>Single-process prediction</p>
+        </div>
+
+        <div class="technology-card">
+            <h3>MPI Parallel Execution</h3>
+            <h2>{{ parallel_time }} sec</h2>
+            <p>Four-process prediction</p>
+        </div>
+
+        <div class="technology-card">
+            <h3>Performance Improvement</h3>
+            <h2>16.31%</h2>
+            <p>Measured time reduction</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TRAFFIC ANALYSIS -->
+
+<section id="upload" class="upload-section">
+
+    <h2>Network Traffic Analysis</h2>
+
+    <p>
+        Upload CIC-IDS2017 compatible network traffic CSV.
+    </p>
+
+    <form action="/analyze"
+          method="POST"
+          enctype="multipart/form-data">
+
+        <input type="file"
+               name="file"
+               accept=".csv"
+               required>
+
+        <button type="submit">
+            Analyze Network Traffic
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- TECHNOLOGIES -->
+
+<section id="about" class="about">
+
+    <h2>Project Technologies</h2>
+
+    <div class="technology-grid">
+
+        <div class="technology-card">
+            Artificial Intelligence
+        </div>
+
+        <div class="technology-card">
+            Random Forest ML
+        </div>
+
+        <div class="technology-card">
+            High Performance Computing
+        </div>
+
+        <div class="technology-card">
+            MPI Parallel Processing
+        </div>
+
+        <div class="technology-card">
+            Python & Flask
+        </div>
+
+        <div class="technology-card">
+            CIC-IDS2017 Dataset
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <p>
+        HPC + AI/ML | Intelligent Cyber Security System
+    </p>
+
+    <p>
+        Academic Project | Network Intrusion Detection
+    </p>
+
+</footer>
+
+</body>
+</html>
+

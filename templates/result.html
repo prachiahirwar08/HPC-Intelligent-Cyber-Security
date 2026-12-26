@@ -1,0 +1,89 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cyber Threat Analysis Results</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <h1>AI Cyber Threat Analysis</h1>
+    <p>Intelligent Network Traffic Classification Results</p>
+</header>
+
+<section class="upload-section">
+
+    <h2>Analysis Completed Successfully</h2>
+
+    <div class="technology-grid">
+
+        <div class="technology-card">
+            <h3>Total Records</h3>
+            <h1>{{ total }}</h1>
+        </div>
+
+        <div class="technology-card">
+            <h3>Detected Attacks</h3>
+            <h1 style="color:#ff4d6d;">{{ attacks }}</h1>
+        </div>
+
+        <div class="technology-card">
+            <h3>Normal Traffic</h3>
+            <h1 style="color:#00e6a0;">{{ benign }}</h1>
+        </div>
+
+        <div class="technology-card">
+            <h3>Attack Percentage</h3>
+            <h1>{{ attack_percentage }}%</h1>
+        </div>
+
+    </div>
+
+    <br>
+
+    <a href="{{ url_for('download_report') }}">
+        <button type="button">
+            Download PDF Report
+        </button>
+    </a>
+
+</section>
+
+
+<section class="upload-section">
+
+    <h2>Network Traffic Classification</h2>
+
+    <p>First 100 analyzed records</p>
+
+    <div style="overflow-x:auto;">
+        {{ results | safe }}
+    </div>
+
+</section>
+
+
+<div style="text-align:center; margin:40px;">
+
+    <a href="/" style="color:#00e6a0; font-size:18px;">
+        Back to Dashboard
+    </a>
+
+</div>
+
+
+<footer>
+    <p>HPC + AI/ML | Intelligent Cyber Security System</p>
+</footer>
+
+</body>
+</html>
+```

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live AI Cyber Security Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='live_style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>🛡️ HPC Intelligent Cyber Security</h1>
+    <p>Live AI Threat Detection Dashboard</p>
+    <span class="status">● AI Detection Engine Active</span>
+</header>
+
+<section class="dashboard">
+
+    <div class="card">
+        <h3>Total Traffic Analyzed</h3>
+        <h2 id="total">0</h2>
+    </div>
+
+    <div class="card attack">
+        <h3>Detected Attacks</h3>
+        <h2 id="attacks">0</h2>
+    </div>
+
+    <div class="card benign">
+        <h3>Normal Traffic</h3>
+        <h2 id="benign">0</h2>
+    </div>
+
+    <div class="card">
+        <h3>Threat Level</h3>
+        <h2 id="threat">LOW</h2>
+    </div>
+
+</section>
+
+<section class="activity">
+    <h2>Live Traffic Analysis</h2>
+    <p id="time">Waiting for traffic...</p>
+    <p id="batch">Waiting for first batch...</p>
+    <p id="message">Initializing AI Detection Engine...</p>
+</section>
+
+<script src="{{ url_for('static', filename='live_dashboard.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,280 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #07111f;
+    color: #e6f1ff;
+}
+
+/* HEADER */
+
+header {
+    padding: 35px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #07111f, #102c4c);
+    border-bottom: 1px solid #1d496d;
+}
+
+header h1 {
+    font-size: 34px;
+    color: #00e6a0;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+header p {
+    color: #9eb8d2;
+    font-size: 16px;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    padding: 20px;
+    background: #0c1c30;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #1e4566;
+}
+
+nav a {
+    color: #b9d7f5;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00e6a0;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 85px 20px;
+    background:
+        radial-gradient(circle at center, #102c4c 0%, #07111f 70%);
+}
+
+.hero h2 {
+    font-size: 36px;
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    color: #9eb8d2;
+    font-size: 18px;
+}
+
+.status {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 13px 25px;
+    border: 1px solid #00e6a0;
+    border-radius: 30px;
+    color: #00e6a0;
+    background: #00e6a010;
+}
+
+.dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    background: #00e6a0;
+    border-radius: 50%;
+    margin-right: 8px;
+    box-shadow: 0 0 10px #00e6a0;
+}
+
+/* DASHBOARD */
+
+.dashboard {
+    padding: 55px 7%;
+    text-align: center;
+}
+
+.dashboard h2,
+.about h2 {
+    color: #00e6a0;
+    margin-bottom: 35px;
+    font-size: 27px;
+}
+
+/* CARDS */
+
+.technology-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.technology-card {
+    padding: 30px 22px;
+    background: linear-gradient(145deg, #10233a, #0c1c30);
+    border: 1px solid #1e4566;
+    border-radius: 15px;
+    color: #b9d7f5;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px #00000020;
+}
+
+.technology-card:hover {
+    transform: translateY(-7px);
+    border-color: #00e6a0;
+    box-shadow: 0 8px 25px #00e6a020;
+}
+
+.technology-card h3 {
+    color: #9eb8d2;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.technology-card h2 {
+    color: #00e6a0;
+    font-size: 29px;
+    margin-bottom: 10px;
+}
+
+.technology-card p {
+    color: #829bb5;
+    font-size: 14px;
+}
+
+/* PERFORMANCE SECTION */
+
+#performance {
+    text-align: center;
+    padding: 55px 7%;
+    background: #0a192a;
+}
+
+#performance h2 {
+    color: #00e6a0;
+    margin-bottom: 15px;
+}
+
+#performance > p {
+    color: #9eb8d2;
+    margin-bottom: 35px;
+}
+
+/* UPLOAD SECTION */
+
+.upload-section {
+    width: 85%;
+    max-width: 850px;
+    margin: 65px auto;
+    padding: 45px;
+    background: linear-gradient(145deg, #10233a, #0c1c30);
+    border: 1px solid #1e4566;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 35px #00000030;
+}
+
+.upload-section h2 {
+    color: #00e6a0;
+    margin-bottom: 15px;
+    font-size: 27px;
+}
+
+.upload-section p {
+    color: #9eb8d2;
+    margin-bottom: 25px;
+}
+
+input[type="file"] {
+    display: block;
+    margin: 25px auto;
+    padding: 12px;
+    color: white;
+    max-width: 100%;
+}
+
+button {
+    padding: 15px 32px;
+    background: linear-gradient(135deg, #00e6a0, #00b985);
+    color: #07111f;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px #00e6a050;
+}
+
+/* ABOUT */
+
+.about {
+    text-align: center;
+    padding: 55px 7% 75px;
+}
+
+.about > p {
+    color: #9eb8d2;
+    margin-bottom: 30px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #0c1c30;
+    color: #7f9bb8;
+    border-top: 1px solid #1e4566;
+    line-height: 2;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    .upload-section {
+        width: 92%;
+        padding: 25px 15px;
+    }
+
+    .dashboard,
+    #performance,
+    .about {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+}

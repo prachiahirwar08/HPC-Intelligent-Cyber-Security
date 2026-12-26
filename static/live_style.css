@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #07111f;
+    color: #eaf2ff;
+    padding: 30px;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background: #101f33;
+    border: 1px solid #203854;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #00e6a0;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #9db2cc;
+    margin-bottom: 15px;
+}
+
+.status {
+    color: #00e6a0;
+    font-weight: bold;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #101f33;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #203854;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #00e6a0;
+}
+
+.card h3 {
+    color: #9db2cc;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.card h2 {
+    color: #00e6a0;
+    font-size: 40px;
+}
+
+.attack h2 {
+    color: #ff4d6d;
+}
+
+.benign h2 {
+    color: #00e6a0;
+}
+
+.activity {
+    background: #101f33;
+    border: 1px solid #203854;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 15px;
+}
+
+.activity h2 {
+    color: #00e6a0;
+    margin-bottom: 20px;
+}
+
+.activity p {
+    margin: 15px 0;
+    color: #c5d5e8;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}
